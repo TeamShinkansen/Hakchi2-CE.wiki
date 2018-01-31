@@ -17,6 +17,7 @@ A fork of hakchi2 from ClusterM that focuses on bringing a number of improvement
   - USB-HOST without the need for hakchi1
   - SD support, with the ability to sync to the SD card (**for now, hakchi1 is still required, but only for flashing uboot.bin!**)
   - Automatic USB mode switching (system will not boot in USB-HOST mode if there is no USB hub attached at boot)
+  - Separation of games for multiboot setups
 - Automatic version detection
   - If hakchi2 is out of date, the newest version will download, including portable users
   - If the kernel or hakchi scripts on the system are out of date, the program will prompt you to update them
