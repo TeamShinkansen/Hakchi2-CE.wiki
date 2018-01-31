@@ -21,6 +21,8 @@ A fork of hakchi2 from ClusterM that focuses on bringing a number of improvement
 - Automatic version detection
   - If hakchi2 is out of date, the newest version will download, including portable users
   - If the kernel or hakchi scripts on the system are out of date, the program will prompt you to update them
+- /nonportable command line switch
+  - If you want your games and settings stored in your documents folder, just add `/nonportable` to the end of any hakchi.exe shortcut.  Also provided is a hakchi-nonportable batch file that will automatically launch it with the argument.
 
 ### UI Improvements 
 
