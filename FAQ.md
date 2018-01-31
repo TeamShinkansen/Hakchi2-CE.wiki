@@ -75,9 +75,9 @@ Also it's possible to install 3rd-party emulator (see below).
 
 **Q: Hey! I know that NES/SNES Mini can run those unsupported games. Also I know that it can run games for other consoles like GBA, Genesis and ever N64!**
 
-**A:** It's true. Since version 2.09 it's possible to install user mods and other emulators. There is our project with RetroArch emulator module: https://github.com/ClusterM/retroarch-clover/releases
+**A:** It's true. Since version 2.09 it's possible to install user mods and other emulators. There is our project with RetroArch emulator module: https://github.com/KMFDManic/NESC-SNESC-Modifications/releases/
 
-Just download "retroarch_with_cores.zip", drag and drop it on hakchi2's window and follow instructions. You can find more info on RetroArch's repo: https://github.com/ClusterM/retroarch-clover/
+Please refer to the guides included in the above pack's archive for tips on installing specific emulation cores. 
 
 
 **Q: I want to run game on RetroArch instead of original emulator, how to do it?**
@@ -105,10 +105,14 @@ But the shell is designed to show only 30 games and there are some issues with o
 * Having too few games causes problems, too. There are should be at least 12 games in the menu to show them without glitches.
 Version 2.11 introduces a folder feature to avoid those problems. It's recommended to split you games in folders to show only 30-40 games per screen.
 
+**Q: Can I expand the storage space in my NES/SNES Mini?**
+
+**A:** Yes! With the custom kernel included with hakchi2 CE v1.0.0 onward, USB host support is fully included, as well as internal SD card support. Users of such storage devices should see full support in hakchi2.
+
 
 **Q: Why I get error C8 whey trying to power off console?**
 
-**A:** Seems like previous questions contains answer.
+**A:** If you are using USB host or SD card modifications, your storage device is likely too slow and causing issues at shutdown. Either upgrade your storage device, or press the power switch a second time to trigger an actual shutdown.
 
 
 **Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!**
@@ -228,12 +232,12 @@ I made it. Just enable this hack in the menu, you can select any button combinat
 **Q: Where I can find a list of all command line arguments for original emulator of NES Mini?**
 
 **A:** The internal emulator (it's named "kachikachi") of the NES Mini has many command line arguments. Seems like some of them are not working, but there is a full listing of "--help" output:
-https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments-(NES-Mini)
+https://github.com/TeamShinkansen/hakchi2/wiki/Command-line-arguments-(NES-Mini)
 
 
 **Q: Where I can find a list of all command line arguments for original emulator of SNES Mini?**
 
-**A:** https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments-(SNES-Mini)
+**A:** https://github.com/TeamShinkansen/hakchi2/wiki/Command-line-arguments-(SNES-Mini)
 
 
 **Q: How do I disable this weird epilepsy protection on NES Mini?**
@@ -248,7 +252,7 @@ https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments-(NES-Mini)
 
 **Q: How to create my own "hmod" modules?**
 
-**A:** I wrote a guide: https://github.com/ClusterM/hakchi2/wiki/Modifications-and-modules-guide
+**A:** I wrote a guide: https://github.com/TeamShinkansen/hakchi2/wiki/Modifications-and-modules-guide
 
 
 **Q: Can I access NES/SNES Mini's internal file system and command line? It will help me create some cool mods!**
@@ -271,16 +275,16 @@ Since version 2.16 all this functions are built in hakchi2, just check "Tools" m
 
 **Q: I found a bug! How can I help you to fix it?**
 
-**A:** Create an issue on GitHub: https://github.com/ClusterM/hakchi2/issues
+**A:** Create an issue on GitHub: https://github.com/TeamShinkansen/hakchi2/issues
 
 Of course you can ask about it on some forums. But I can't read them all. Please use the link above if you want to let me know about this bug. Please do not report me about emulation bugs, hakchi2 is not emulator. Do not forget to say version number (internal, you can find it into about box). Do not report me about "some error" messages, please say me exact error text. You can use Ctrl+C to copy it.
 
-Also there is guide how to make good bugreport: https://github.com/ClusterM/hakchi2/wiki/If-you-have-any-problems
+Also there is guide how to make good bugreport: https://github.com/TeamShinkansen/hakchi2/wiki/If-you-have-any-problems
 
 
 **Q: Your English is awful! Can we do something about it?**
 
-**A:** hakchi2 is opensource: https://github.com/ClusterM/hakchi2
+**A:** hakchi2 is opensource: https://github.com/TeamShinkansen/hakchi2
 So you can clone it, fix, upload and make pull requests. Or just send me list of fixes.
 Also you can help to translate hakchi2 to your language. We are using Google Sheets for it: https://docs.google.com/spreadsheets/d/1yrXH-6g61klKmuXTVf3f0ah8DCQObu-9YEJRoWTeuik/
 
@@ -289,7 +293,7 @@ Contact me and I'll give you access.
 
 **Q: How can I donate to you?**
 
-**A:** My PayPal: clusterrr@clusterrr.com
+**A:** Cluster's PayPal: clusterrr@clusterrr.com
 
 And thank you! This really helps me a lot. I have many ideas in my head but I have not so much time because I'm busy with commercial projects. Remember that it's just hobby for me, I'm doing it for fun :)
 
