@@ -128,3 +128,11 @@ A fork of hakchi2 from ClusterM that focuses on bringing a number of improvement
 - Reworked grouping code to allow combining original games sorting AND group by app
 - Fix exceptions with unknown apps (hopefully)
 - Add custom app groups
+
+### FAQ / Common Problems
+
+- **Q:** On app start, I receive an error about "System.NotSupportedException: The requested security protocol is not supported."
+- **A:** You are most likely on an older version of .NET, or a version of Windows older than Windows 10. Microsoft has provided a hotfix for this issue, please download it here: https://support.microsoft.com/en-us/help/3154518/support-for-tls-system-default-versions-included-in-the--net-framework
+
+- **Q:** I'm having a lot of errors when I run the app directly from my USB device
+- **A:** There seem to be stability issues with USB devices that are FAT32. For best results, we advise formatting your device as NTFS. NTFS is generally recommended over FAT32, anyway.
